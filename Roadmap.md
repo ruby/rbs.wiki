@@ -12,6 +12,6 @@ Issues will be linked from each item for discussion.
 * Annotation for special primitive methods to help type checker to give special reasoning on method calls
 * Error tolerant parsing
 
-# 2.6
+# 2.7
 
 * Block types with the type of `self`
