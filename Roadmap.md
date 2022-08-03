@@ -2,6 +2,10 @@ This is the list of features that are planned for the next a few releases and fo
 
 Issues will be linked from each item for discussion.
 
+# 2.7
+
+* Block types with the type of `self` (https://github.com/ruby/rbs/issues/1077)
+
 # Future
 
 * Better block type <-> proc type interoperability
@@ -11,7 +15,3 @@ Issues will be linked from each item for discussion.
 * Loading RDoc from RBS (GSoC 2022 project)
 * Annotation for special primitive methods to help type checker to give special reasoning on method calls
 * Error tolerant parsing
-
-# 2.7
-
-* Block types with the type of `self`
