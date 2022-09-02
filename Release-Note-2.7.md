@@ -1,3 +1,7 @@
+## DRAFT
+
+----
+
 **RBS 2.7.0.pre.1 is the latest version of RBS 2.7.**
 
 Some of the highlights in RBS 2.7 are:
