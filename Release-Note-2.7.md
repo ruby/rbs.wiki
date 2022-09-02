@@ -56,7 +56,7 @@ $ bundle exec rdoc sig
 
 This is preliminary implementation of the RDoc support. It lacks many important features -- supporting generic classes, generating interface & type alias docs, ...
 
-**Acknowledgement:** This work is supported by Google Summer of Code 2022.
+**Acknowledgement:** This is a work by [a contributor](https://github.com/raosush) supported by Google Summer of Code 2022.
 
 ### Signature updates
 
