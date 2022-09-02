@@ -1,8 +1,9 @@
 **RBS 2.7.0.pre.1 is the latest version of RBS 2.7.**
 
-The highlight in RBS 2.7 is:
+Some of the highlights in RBS 2.7 are:
 
 * Self type bindings in procs and blocks ([#1077](https://github.com/ruby/rbs/issues/1077))
+* RDoc plugin ([#1048](https://github.com/ruby/rbs/pull/1048))
 
 You can install it with `$ gem install --pre rbs` or using bundler.
 
