@@ -1,7 +1,3 @@
-## DRAFT
-
-----
-
 **RBS 2.7.0.pre.1 is the latest version of RBS 2.7.**
 
 Some of the highlights in RBS 2.7 are:
@@ -50,4 +46,27 @@ class Foo
 end
 ```
 
+### RDoc plugin
+
+RBS 2.7 provides a RDoc plugin that reads RBS files and generates RDoc.
+
+```
+$ bundle exec rdoc sig
+```
+
+This is preliminary implementation of the RDoc support. It lacks many important features -- supporting generic classes, generating interface & type alias docs, ...
+
+**Acknowledgement:** This work is supported by Google Summer of Code 2022.
+
 ### Signature updates
+
+* fiber ([#1071](https://github.com/ruby/rbs/pull/1071))
+* `BigDecimal` ([#1053](https://github.com/ruby/rbs/pull/1053))
+* `ERB::Util`, `ERB::DefMethod` ([#1074](https://github.com/ruby/rbs/pull/1074))
+* `Float::Infinity` ([#1095](https://github.com/ruby/rbs/pull/1095))
+* `Logger` ([#1046](https://github.com/ruby/rbs/pull/1046))
+* `IO.pipe`, `IO.foreach` ([#1057](https://github.com/ruby/rbs/pull/1057))
+* `Module#refine` ([#1064](https://github.com/ruby/rbs/pull/1064))
+* `Regexp.new` ([#1059](https://github.com/ruby/rbs/pull/1059))
+* `StringIO#write` ([#1065](https://github.com/ruby/rbs/pull/1065))
+* `Warning.#warn`, `Kernel.#warn` ([#1056](https://github.com/ruby/rbs/pull/1056))
