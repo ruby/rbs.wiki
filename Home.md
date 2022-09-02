@@ -1,1 +1,1 @@
-Welcome to the ruby-signature wiki!
+Welcome to the RBS wiki!
