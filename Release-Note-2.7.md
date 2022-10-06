@@ -1,4 +1,4 @@
-**RBS 2.7.0.pre.1 is the latest version of RBS 2.7.**
+**RBS 2.7.0.pre.3 is the latest version of RBS 2.7.**
 
 Some of the highlights in RBS 2.7 are:
 
@@ -8,12 +8,12 @@ Some of the highlights in RBS 2.7 are:
 You can install it with `$ gem install --pre rbs` or using bundler.
 
 ```
-gem 'rbs', '~> 2.7.0.pre.1'
+gem 'rbs', '~> 2.7.0.pre'
 ```
 
 See the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
 
-You can upgrade RBS 2.6 in Ruby programs safely without any modification, if you don't use the self type binding.
+You can upgrade RBS 2.6 in Ruby programs safely without any modification.
 
 ### Self type bindings in procs and blocks
 
