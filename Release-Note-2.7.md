@@ -1,14 +1,14 @@
-**RBS 2.7.0.pre.3 is the latest version of RBS 2.7.**
+**RBS 2.7.0 is the latest version of RBS 2.7.**
 
 Some of the highlights in RBS 2.7 are:
 
 * Self type bindings in procs and blocks ([#1077](https://github.com/ruby/rbs/issues/1077))
 * RDoc plugin ([#1048](https://github.com/ruby/rbs/pull/1048))
 
-You can install it with `$ gem install --pre rbs` or using bundler.
+You can install it with `$ gem install rbs` or using bundler.
 
 ```
-gem 'rbs', '~> 2.7.0.pre'
+gem 'rbs', '~> 2.7.0'
 ```
 
 See the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
@@ -61,6 +61,10 @@ This is preliminary implementation of the RDoc support. It lacks many important 
 ### Signature updates
 
 * fiber ([#1071](https://github.com/ruby/rbs/pull/1071))
+* rubygems ([#1107](https://github.com/ruby/rbs/pull/1107))
+* `OptionParser` ([#1114](https://github.com/ruby/rbs/pull/1114))
+* `Set` ([#1110](https://github.com/ruby/rbs/pull/1110))
+* `RDoc::Markup` ([#1109](https://github.com/ruby/rbs/pull/1109))
 * `BigDecimal` ([#1053](https://github.com/ruby/rbs/pull/1053))
 * `ERB::Util`, `ERB::DefMethod` ([#1074](https://github.com/ruby/rbs/pull/1074))
 * `Float::Infinity` ([#1095](https://github.com/ruby/rbs/pull/1095))
@@ -69,4 +73,6 @@ This is preliminary implementation of the RDoc support. It lacks many important 
 * `Module#refine` ([#1064](https://github.com/ruby/rbs/pull/1064))
 * `Regexp.new` ([#1059](https://github.com/ruby/rbs/pull/1059))
 * `StringIO#write` ([#1065](https://github.com/ruby/rbs/pull/1065))
+* `Symbol#start_with?` ([#1118](https://github.com/ruby/rbs/pull/1118))
+* `URL::*.build` ([#1118](https://github.com/ruby/rbs/pull/1118))
 * `Warning.#warn`, `Kernel.#warn` ([#1056](https://github.com/ruby/rbs/pull/1056))
