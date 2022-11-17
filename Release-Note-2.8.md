@@ -1,5 +1,3 @@
-**Status:** Draft
-
 **RBS 2.8.0.pre.1 is the latest version of RBS 2.8.**
 
 Some of the highlights in RBS 2.8 are:
@@ -7,7 +5,7 @@ Some of the highlights in RBS 2.8 are:
 * Support to call collection command in child dir ([#1025](https://github.com/ruby/rbs/pull/1025), [#1135](https://github.com/ruby/rbs/pull/1135))
 * Make type/method-type parser more flexible about input position ([#1140](https://github.com/ruby/rbs/pull/1140))
 
-You can install it with `$ gem install rbs` or using Bundler.
+You can install it with `$ gem install rbs --pre` or using Bundler.
 
 ```ruby
 gem 'rbs', '~> 2.8.0.pre'
@@ -32,9 +30,9 @@ RBS::Parser.parse_type("() -> void () -> String", range: 6...10)   # Returns `vo
 RBS::Parser.parse_type("() -> void () -> String", range: 6...)     # Returns `void` too
 ```
 
-If `range:` is specified, the parser consumes one type/method-type and just returns, not raises an error even if the input has more tokens other than EOF.
+When `range:` is specified, the parser consumes one type/method-type and just returns, doesn't raises an error even if the input has more tokens other than EOF. You can use the new `range:` version to parse from the middle of the input and then continue processing the rest of the input.
 
-You can use the new API to parse from the middle of the input and then continue processing the rest of the input.
+When `range:` keyword is not given, it works as the previous version. It assumes all of the input is one type/method-type and raises an error if there is more token left.
 
 ### Signature updates
 
