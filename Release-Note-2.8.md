@@ -1,14 +1,14 @@
-**RBS 2.8.0.pre.1 is the latest version of RBS 2.8.**
+**RBS 2.8.0 is the latest version of RBS 2.8.**
 
 Some of the highlights in RBS 2.8 are:
 
 * Support to call collection command in child dir ([#1025](https://github.com/ruby/rbs/pull/1025), [#1135](https://github.com/ruby/rbs/pull/1135))
 * Make type/method-type parser more flexible about input position ([#1140](https://github.com/ruby/rbs/pull/1140))
 
-You can install it with `$ gem install rbs --pre` or using Bundler.
+You can install it with `$ gem install rbs` or using Bundler.
 
 ```ruby
-gem 'rbs', '~> 2.8.0.pre'
+gem 'rbs', '~> 2.8.0'
 ```
 
 See the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
@@ -36,6 +36,7 @@ When `range:` keyword is not given, it works as the previous version. It assumes
 
 ### Signature updates
 
+* random ([#1144](https://github.com/ruby/rbs/pull/1144))
 * `IO` ([#1132](https://github.com/ruby/rbs/pull/1132))
 * `IO::Buffer` ([#1137](https://github.com/ruby/rbs/pull/1137))
 * `IPAddr` ([#1131](https://github.com/ruby/rbs/pull/1131), [#1151](https://github.com/ruby/rbs/pull/1151))
