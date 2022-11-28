@@ -1,4 +1,4 @@
-**RBS 2.8.0 is the latest version of RBS 2.8.**
+**RBS 2.8.1 is the latest version of RBS 2.8.**
 
 Some of the highlights in RBS 2.8 are:
 
