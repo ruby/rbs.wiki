@@ -1,5 +1,3 @@
-**RBS 2.8.1 is the latest version of RBS 2.8.**
-
 Some of the highlights in RBS 2.8 are:
 
 * Support to call collection command in child dir ([#1025](https://github.com/ruby/rbs/pull/1025), [#1135](https://github.com/ruby/rbs/pull/1135))
