@@ -2,7 +2,8 @@
 
 Some of the highlights in RBS 3.0 are:
 
-* Adding class/module alias syntax
+* Adding class/module alias syntax ([#1219](https://github.com/ruby/rbs/pull/1219))
+* RBS collection skips loading `require: false` gems (TBA)
 
 You can install it with `$ gem install rbs --pre` or using Bundler.
 
