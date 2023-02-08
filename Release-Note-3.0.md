@@ -46,7 +46,7 @@ HashWithIndifferentAccess = ActiveSupport::HashWithIndifferentAccess
 
 The spec: https://hackmd.io/@soutaro/rJ6CqDQss
 
-The `use` syntax also defines alias names of type names, but unlike the class alias syntax, no constant is defined and it works for per-file basis.
+The `use` syntax also defines alias names of type names, but unlike the class alias syntax, no constant is defined and it works on per-file basis.
 
 ```rbs
 use RBS::TypeName
@@ -56,7 +56,7 @@ use RBS::AST::Declarations::*
 
 With the directives, you can use `TypeName` for `::RBS::TypeName`, `NS` for `::RBS::Namespace`, and all types names under `::RBS::AST::Declarations` with unqualified names.
 
-This is an RBS specific feature that has no corresponding Ruby code. This helps keeping type signatures compact/clean/streamlined.
+This is an RBS specific feature that has no corresponding Ruby code. This helps keeping your type signatures compact and clean.
 
 ## RBS collection skips loading `require: false` gems
 
