@@ -17,7 +17,7 @@ See the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for th
 
 There are breaking changes from RBS 2.8. Read [the upgrade guide](#upgrade-guide-) below if you develop with RBS library.
 
-### Add class/module alias syntax
+## Add class/module alias syntax
 
 The spec: https://hackmd.io/@soutaro/HkgF2HHco
 
@@ -80,29 +80,29 @@ gems:
 
 You can delete the lines, and just add `require: false` in your Gemfile instead.
 
-### Upgrade guide 💪
+## Upgrade guide 💪
 
 RBS 3.0 has several breaking changes. This section explains the overview of the incompatibilities to help you making your Ruby code work with 3.0.
 
-#### AST changes
+### AST changes
 
-##### For class/module alias
+#### For class/module alias
 
 * `RBS::AST::Declarations::Alias` is now renamed to `TypeAlias`
 * `RBS::AST::Declarations::ClassAlias` and `RBS::AST::Declarations::ModuleAlias` are added
 * `RBS::AST::Declarations::t` now has `ClassAlias` and `ModuleAlias`
 
-##### For `use` syntax
+#### For `use` syntax
 
 * `RBS::AST::Directives` is added for `use` directive
 
-##### For per-method-overload annotations
+#### For per-method-overload annotations
 
 * `RBS::AST::Members::MethodDefinition::Overload` is added
 * `RBS::AST::Members::MethodDefinition#method_types` is renamed to `#overloads`
 * `RBS::AST::Members::MethodDefinition#overload?` is renamed to `#overloading?`
 
-#### `RBS::Environment` utilities
+### `RBS::Environment` utilities
 
-#### Parser method type
+### Parser method type
 
