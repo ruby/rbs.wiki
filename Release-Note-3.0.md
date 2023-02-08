@@ -2,8 +2,9 @@
 
 Some of the highlights in RBS 3.0 are:
 
-* Adding class/module alias syntax ([#1219](https://github.com/ruby/rbs/pull/1219))
-* RBS collection skips loading `require: false` gems (TBD)
+* Add class/module alias syntax ([#1219](https://github.com/ruby/rbs/pull/1219))
+* Add `use` syntax ([\#1224](https://github.com/ruby/rbs/pull/1224))
+* RBS collection skips loading `require: false` gems ([\#1222](https://github.com/ruby/rbs/pull/1222))
 * The bundled `core` RBS signatures are upgraded to Ruby 3.2 (TBD)
 
 You can install it with `$ gem install rbs --pre` or using Bundler.
@@ -14,8 +15,71 @@ gem 'rbs', '~> 3.0.0.dev'
 
 See the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
 
-There are breaking changes from RBS 2.8. Read the upgrade guide below.
+There are breaking changes from RBS 2.8. Read [the upgrade guide](#upgrade-guide-) below.
 
-### Upgrade guide
+### Add class/module alias syntax
+
+The spec: https://hackmd.io/@soutaro/HkgF2HHco
+
+The class/module alias syntax allows defining alias of classes and modules.
+
+```rbs
+class HashWithIndifferentAccess = ActiveSupport::HashWithIndifferentAccess
+```
+
+The sample code above defines `::HashWithIndifferentAccess` that is another name of `::ActiveSupport::HashWithIndifferentAccess`.
+
+The difference between `type` alias syntax is that it is a class/module. So you can inherit from the alias class or mixin the alias modules.
+
+```rbs
+class MyHash < HashWithIndifferentAccess
+end
+```
+
+The type definition corresponds to the following Ruby code that defines a constant.
+
+```ruby
+HashWithIndifferentAccess = ActiveSupport::HashWithIndifferentAccess
+```
+
+## Add `use` syntax
+
+The spec: https://hackmd.io/@soutaro/rJ6CqDQss
+
+The `use` syntax also defines alias names of type names, but unlike the class alias syntax, no constant is defined and it works for per-file basis.
+
+```rbs
+use RBS::TypeName
+use RBS::Namespace as NS
+use RBS::AST::Declarations::*
+```
+
+With the directives, you can use `TypeName` for `::RBS::TypeName`, `NS` for `::RBS::Namespace`, and all types names under `::RBS::AST::Declarations` with unqualified names.
+
+This is an RBS specific feature that has no corresponding Ruby code. This helps keeping type signatures compact/clean/streamlined.
+
+## RBS collection skips loading `require: false` gems
+
+Both libraries and applications are bundled with Bundler -- libraries are loaded in your application, but apps are not. Apps are executed in different process, and your Ruby code doesn't depends the classes/modules of the app dependencies.
+
+RBS collection now skips loading RBS files of app dependencies, if the dependency is declared with `require: false` in Gemfile.
+
+```ruby
+gem 'steep', require: false        # Steep is a type checker and usually apps don't need its type definition
+```
+
+You may have written `rbs_collection.yaml` entry to skip loading RBS of a gem.
+
+```
+gems:
+  - name: steep
+    ignore: true
+  - name: rbs
+    ignore: true
+```
+
+You can delete the lines, and just add `require: false` in your Gemfile instead.
+
+### Upgrade guide 💪
 
 TBA
