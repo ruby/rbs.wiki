@@ -80,6 +80,8 @@ gems:
 
 You can delete the lines, and just add `require: false` in your Gemfile instead.
 
+To upgrade to the latest setup, edit the Gemfile and `rbs_collection.yaml`, run `$ rbs collection update`, and commit the updated `rbs_collection.lock.yaml`.
+
 ## Upgrade guide 💪
 
 RBS 3.0 has several breaking changes. This section explains the overview of the incompatibilities to help you making your Ruby code work with 3.0.
