@@ -62,10 +62,10 @@ This is an RBS specific feature that has no corresponding Ruby code. This helps 
 
 Both libraries and applications are bundled with Bundler -- libraries are loaded in your application, but apps are not. Apps are executed in different process, and your Ruby code doesn't depends the classes/modules of the app dependencies.
 
-RBS collection now skips loading RBS files of app dependencies, if the dependency is declared with `require: false` in Gemfile.
+RBS collection now skips loading RBS files of app dependencies, which is declared with `require: false` in Gemfile.
 
 ```ruby
-gem 'steep', require: false        # Steep is a type checker and usually apps don't need its type definition
+gem 'steep', require: false        # You usually don't need type definitions of Steep
 ```
 
 You may have written `rbs_collection.yaml` entry to skip loading RBS of a gem.
