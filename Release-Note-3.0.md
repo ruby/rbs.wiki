@@ -102,7 +102,15 @@ RBS 3.0 has several breaking changes. This section explains the overview of the 
 * `RBS::AST::Members::MethodDefinition#method_types` is renamed to `#overloads`
 * `RBS::AST::Members::MethodDefinition#overload?` is renamed to `#overloading?`
 
-### `RBS::Environment` utilities
-
 ### Parser method type
 
+* The deprecated overloadings with `line:` and `column:` keywords of `RBS::Parser.parse_method_type` and `RBS::Parser.parse_type` are deleted
+* `RBS::Parser.parse_signature` now returns a triple of `RBS::Buffer`, `Array[RBS::AST::Directives::t]`, and `Array[RBS::AST::Declarations::t]`
+* `RBS::EnvironmentLoader#each_signature` is added, and `#each_decl` is deleted
+
+### `RBS::Environment` utilities
+
+* `RBS::Environment::ModuleEntry` and `RBS::Environment::ClassEntry` are added, replacing usages of `MultiEntry[T]`
+* `RBS::Environment::ModuleAliasEntry`, `RBS::Environment::ClassAliasEntry`, `RBS::Environment::InterfaceEntry`, `RBS::Environment::ConstantEntry`, and `RBS::Environment::GlobalEntry` are added, replacing usage of `SingleEntry[N, T]`
+* `RBS::Environment#add_signature` is introduced to support `use` directives, you can use the method instead of `#<<`
+* Many utility methods are added, like `module_name?`, `constant_entry`, ... Use those methods instead of directly accessing the internal data structures like `#class_decls` and `#type_alias_decls` (renamed from `#alias_decls`)
