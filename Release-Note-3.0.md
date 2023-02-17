@@ -5,7 +5,7 @@ Some of the highlights in RBS 3.0 are:
 * Add class/module alias syntax ([#1219](https://github.com/ruby/rbs/pull/1219))
 * Add `use` syntax ([\#1224](https://github.com/ruby/rbs/pull/1224))
 * RBS collection skips loading `require: false` gems ([\#1222](https://github.com/ruby/rbs/pull/1222))
-* The bundled `core` RBS signatures are upgraded to Ruby 3.2 (TBD)
+* The bundled `core`/`stdlib` RBS signatures are updated to Ruby 3.2 ([#1237](https://github.com/ruby/rbs/pull/1237), [#1238](https://github.com/ruby/rbs/pull/1238), [#1240](https://github.com/ruby/rbs/pull/1240), [#1241](https://github.com/ruby/rbs/pull/1241), [#1242](https://github.com/ruby/rbs/pull/1242))
 
 You can install it with `$ gem install rbs --pre` or using Bundler.
 
