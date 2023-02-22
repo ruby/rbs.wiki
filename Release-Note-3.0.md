@@ -1,5 +1,3 @@
-**RBS 3.0** is a pre-release version. You can install the development version for testing.
-
 Some of the highlights in RBS 3.0 are:
 
 * Add class/module alias syntax ([#1219](https://github.com/ruby/rbs/pull/1219))
@@ -8,10 +6,10 @@ Some of the highlights in RBS 3.0 are:
 * RBS collection supports *local source* ([#854](https://github.com/ruby/rbs/pull/854))
 * The bundled `core`/`stdlib` RBS signatures are updated to Ruby 3.2 ([#1237](https://github.com/ruby/rbs/pull/1237), [#1238](https://github.com/ruby/rbs/pull/1238), [#1240](https://github.com/ruby/rbs/pull/1240), [#1241](https://github.com/ruby/rbs/pull/1241), [#1242](https://github.com/ruby/rbs/pull/1242))
 
-You can install it with `$ gem install rbs --pre` or using Bundler.
+You can install it with `$ gem install rbs` or using Bundler.
 
 ```ruby
-gem 'rbs', '~> 3.0.0.dev'
+gem 'rbs', '~> 3.0.0'
 ```
 
 See the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
