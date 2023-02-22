@@ -57,29 +57,32 @@ With the directives, you can use `TypeName` for `::RBS::TypeName`, `NS` for `::R
 
 This is an RBS specific feature that has no corresponding Ruby code. This helps keeping your type signatures compact and clean.
 
-## RBS collection skips loading `require: false` gems
+## RBS collection skips loading *application* gems
 
 Both libraries and applications are bundled with Bundler -- libraries are loaded in your application, but apps are not. Apps are executed in different process, and your Ruby code doesn't depends the classes/modules of the app dependencies.
 
-RBS collection now skips loading RBS files of app dependencies, which is declared with `require: false` in Gemfile.
+RBS collection now skips loading RBS files of app dependencies, which is identified if it's declared with `require: false` in `Gemfile`.
 
 ```ruby
-gem 'steep', require: false        # You usually don't need type definitions of Steep
+gem 'steep', require: false        # RBS collection assumes that Steep is an application
 ```
 
-You may have written `rbs_collection.yaml` entry to skip loading RBS of a gem.
+If you have an application dependency without `require: false`, you can add an entry in `rbs_collection.yaml`.
 
 ```
 gems:
   - name: steep
-    ignore: true
-  - name: rbs
-    ignore: true
+    ignore: true   # Explicitly ignore the dependency
 ```
 
-You can delete the lines, and just add `require: false` in your Gemfile instead.
+It's the same with the other side. If you want to include the RBS of an `require: false` dependency, you can add an entry in `rbs_collection.yaml` to load it.
 
-To upgrade to the latest setup, edit the Gemfile and `rbs_collection.yaml`, run `$ rbs collection update`, and commit the updated `rbs_collection.lock.yaml`.
+```
+gems:
+  - name: steep    # Explicitly declare the dependency, without ignoring it
+```
+
+To upgrade to the latest setup, edit the `Gemfile` and `rbs_collection.yaml`, run `$ rbs collection update`, and commit the updated `rbs_collection.lock.yaml`.
 
 ## Upgrade guide 💪
 
@@ -114,4 +117,5 @@ RBS 3.0 has several breaking changes. This section explains the overview of the 
 * `RBS::Environment::ModuleEntry` and `RBS::Environment::ClassEntry` are added, replacing usages of `MultiEntry[T]`
 * `RBS::Environment::ModuleAliasEntry`, `RBS::Environment::ClassAliasEntry`, `RBS::Environment::InterfaceEntry`, `RBS::Environment::ConstantEntry`, and `RBS::Environment::GlobalEntry` are added, replacing usage of `SingleEntry[N, T]`
 * `RBS::Environment#add_signature` is introduced to support `use` directives, you can use the method instead of `#<<`
+* `RBS::Environment#buffers_decls` is moved to `RBS::Environment#signatures`
 * Many utility methods are added, like `module_name?`, `constant_entry`, ... Use those methods instead of directly accessing the internal data structures like `#class_decls` and `#type_alias_decls` (renamed from `#alias_decls`)
