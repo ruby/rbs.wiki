@@ -17,7 +17,9 @@ Issues will be linked from each item for discussion.
 
 ---
 
-# [[Release-Note-3.0]]
+# Released versions
+
+## [[Release-Note-3.0]]
 
 * Clean up private API
 * Skip loading RBS of libraries that is marked not `require`-ed through Bundler ([#1148](https://github.com/ruby/rbs/issues/1148))
@@ -25,12 +27,12 @@ Issues will be linked from each item for discussion.
 * Class name alias
 * `use` syntax to give shorter type names
 
-# [[Release-Note-2.8]]
+## [[Release-Note-2.8]]
 
 * Let parser to parse from and to middle of the buffer
 * Support to call collection command in child dir
 
-# [[Release-Note-2.7]]
+## [[Release-Note-2.7]]
 
 * Block types with the type of `self` ([#1077](https://github.com/ruby/rbs/issues/1077))
 * Loading RDoc from RBS (GSoC 2022 project)
