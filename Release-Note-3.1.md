@@ -9,7 +9,7 @@ You can install it with `$ gem install rbs` or using Bundler.
 gem 'rbs', '~> 3.1.0'
 ```
 
-See the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
+Read the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
 
 There are no (intended) breaking changes in RBS 3.1. You can upgrade safely from 3.0 to 3.1.
 
