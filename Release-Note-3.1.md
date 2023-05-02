@@ -15,7 +15,7 @@ There are no (intended) breaking changes in RBS 3.1. You can upgrade safely from
 
 ## Add `rbs subtract` method
 
-`rbs subtract` deletes the duplicated definitions from RBS files. That helps working with both auto-generated signatures and manually-changed signatures. You will generate a RBS file with generators, like `rbs prototype` or `rbs_rails`, and will modify some of the declarations manually for precise type checking. Then you can use the `rbs subtract` to avoid re-generated definition breaks everything.
+`rbs subtract` deletes the duplicated definitions from RBS files. That helps working with both auto-generated signatures and manually-changed signatures. You will generate an RBS file with generators, like `rbs prototype` or `rbs_rails`, and will modify some of the declarations manually for precise type checking. Then you can use the `rbs subtract` to avoid re-generated definition breaks everything.
 
 ```sh
 # Generate RBSs for Active Record models under sig/rbs_rails directory
