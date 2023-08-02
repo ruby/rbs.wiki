@@ -2,9 +2,10 @@ This is the list of features that are planned for the next a few releases and fo
 
 Issues will be linked from each item for discussion.
 
-# 3.1
+# 3.2
 
-* ???
+* Delay type name resolution for faster startup
+* *Untyped* block type/method type parameter syntax `(?) -> T`
 
 # Future
 
@@ -18,6 +19,10 @@ Issues will be linked from each item for discussion.
 ---
 
 # Released versions
+
+## [[Release-Note-3.1]]
+
+* `rbs subtract` command
 
 ## [[Release-Note-3.0]]
 
