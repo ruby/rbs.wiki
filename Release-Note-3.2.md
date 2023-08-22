@@ -1,11 +1,9 @@
-**RBS 3.2 is a pre-released version.**
-
 RBS 3.2 is a relatively minor upgrade. It includes many signature updates and some tool improvements. 
 
-You can install it with `$ gem install rbs --pre` or using Bundler.
+You can install it with `$ gem install rbs` or using Bundler.
 
 ```ruby
-gem 'rbs', '~> 3.2.0.pre'
+gem 'rbs', '~> 3.2.0'
 ```
 
 Read the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
