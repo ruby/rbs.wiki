@@ -52,6 +52,8 @@ class IO
 end
 ```
 
+The printed RBS only contains methods that is not included in the currently loaded RBS definition.
+
 ## Add `__todo__` type
 
 RBS now has `__todo__` type ([\#1520](https://github.com/ruby/rbs/pull/1520)). It's equivalent to `untyped`, but has different textual representation.
