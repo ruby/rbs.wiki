@@ -2,8 +2,8 @@
 
 Some of the highlights in RBS 3.3 are:
 
-* Add `rbs diff` command
-* Add `--todo` option to `rbs prototype runtime`
+* Add `rbs diff` command ([#1459](https://github.com/ruby/rbs/pull/1459))
+* Add `--todo` option to `rbs prototype runtime` ([#1470](https://github.com/ruby/rbs/pull/1470), [#1539](https://github.com/ruby/rbs/pull/1539))
 * Add `__todo__` type ([\#1520](https://github.com/ruby/rbs/pull/1520))
 * Additional syntactic validation with `rbs validate` ([\#1566](https://github.com/ruby/rbs/pull/1566))
 * Delete `sources:` section from `rbs_collection.lock.yaml` ([\#1544](https://github.com/ruby/rbs/pull/1544))
@@ -16,20 +16,40 @@ gem 'rbs', '~> 3.3.0.pre'
 
 Read the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
 
-RBS 3.3 has many stdlib signature updates. Updating from 3.2 may cause having different type checking results.
+RBS 3.3 has many stdlib signature updates. **Updating from 3.2 may cause having different type checking results.**
 
 ## Add `rbs diff` command 
 
 `rbs diff` helps understanding the changes between two sets of RBS type definitions.
 
-(TBA)
+```
+$ bundle exec rbs --no-collection diff --format diff --type-name ActiveStorage::Attachment --before ../gem_rbs_collection/gems/activestorage/6.0 --after ../gem_rbs_collection/gems/activestorage/6.1
+- def self.has_one_attached: (::String | ::Symbol name, ?dependent: ::Symbol dependent) -> void
++ def self.has_one_attached: (::String | ::Symbol name, ?dependent: ::Symbol dependent, ?service: ::String | ::Symbol | nil service, ?strict_loading: bool strict_loading) -> void
+
+- def self.has_many_attached: (::String | ::Symbol name, ?dependent: ::Symbol dependent) -> void
++ def self.has_many_attached: (::String | ::Symbol name, ?dependent: ::Symbol dependent, ?service: ::String | ::Symbol | nil service, ?strict_loading: bool strict_loading) -> void
+```
 
 ## Add `--todo` option to `rbs prototype runtime`
 
 `rbs prototype runtime` now accepts `--todo` option, which generates only missing RBS declarations.
 
-```sh
-(Example here)
+```
+$ bundle exec rbs prototype runtime --todo IO
+class IO
+  public
+
+  def external_encoding: () -> untyped
+
+  def pread: (*untyped) -> untyped
+
+  def pwrite: (untyped, untyped) -> untyped
+
+  def to_path: () -> untyped
+
+  def wait_priority: (*untyped) -> untyped
+end
 ```
 
 ## Add `__todo__` type
