@@ -33,7 +33,7 @@ $ bundle exec rbs --no-collection diff --format diff --type-name ActiveStorage::
 
 ## Add `--todo` option to `rbs prototype runtime`
 
-`rbs prototype runtime` now accepts `--todo` option, which generates only missing RBS declarations.
+`rbs prototype runtime` now accepts `--todo` option, which generates only missing RBS declarations. It is useful to identify the Ruby implementation changes that is not included in the RBS files.
 
 ```
 $ bundle exec rbs prototype runtime --todo IO
