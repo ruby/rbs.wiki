@@ -2,10 +2,10 @@ This is the list of features that are planned for the next a few releases and fo
 
 Issues will be linked from each item for discussion.
 
-# 3.2
+# 3.4
 
 * Delay type name resolution for faster startup
-* *Untyped* block type/method type parameter syntax `(?) -> T`
+* New syntax for *untyped* block type/method type parameters: `(?) -> T`
 
 # Future
 
@@ -15,10 +15,16 @@ Issues will be linked from each item for discussion.
 * Annotation for special primitive methods to help type checker to give special reasoning on method calls
 * Error tolerant parsing
 
-
 ---
 
 # Released versions
+
+## [[Release-Note-3.3]]
+
+* Add `rbs diff` command
+* Add `__todo__` type
+
+## [[Release-Note-3.2]]
 
 ## [[Release-Note-3.1]]
 
