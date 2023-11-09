@@ -1,5 +1,3 @@
-**RBS 3.3 is pre-released version.**
-
 Some of the highlights in RBS 3.3 are:
 
 * Add `rbs diff` command ([#1459](https://github.com/ruby/rbs/pull/1459))
@@ -8,10 +6,10 @@ Some of the highlights in RBS 3.3 are:
 * Additional syntactic validation with `rbs validate` ([\#1566](https://github.com/ruby/rbs/pull/1566))
 * Delete `sources:` section from `rbs_collection.lock.yaml` ([\#1544](https://github.com/ruby/rbs/pull/1544))
 
-You can install it with `$ gem install rbs --pre` or using Bundler.
+You can install it with `$ gem install rbs` or using Bundler.
 
 ```ruby
-gem 'rbs', '~> 3.3.0.pre'
+gem 'rbs', '~> 3.3.0'
 ```
 
 Read the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
