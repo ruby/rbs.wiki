@@ -16,7 +16,7 @@ RBS 3.4 has many stdlib signature updates. **Updating to 3.4 may cause having di
 
 ## Improvement on `rbs validate` ([#1648](https://github.com/ruby/rbs/pull/1648)) 
 
-@ksss implemented a major improvement on `rbs validate`. Instead of stopping the validation after the first error is detected, it validates all of the type definitions printing detected problems. It also generates a prettier outputs showing the highlighted line of RBS source code.
+[@ksss](https://github.com/ksss) implemented a major improvement on `rbs validate`. Instead of stopping the validation after the first error is detected, it validates all of the type definitions printing detected problems. It also generates a prettier outputs showing the highlighted line of RBS source code.
 
 ```
 $ rbs -I sig validate
@@ -66,7 +66,7 @@ end
 
 Do you want to support common `to_?` methods? You can test them using `with_***` helpers, like `with_int`.
 
-```
+```rb
 class YourGemClassTest < Minitest::Test
   def test_foo
     with_int(123) do |i|    # `i` will be an Integer or an object with `#to_i` method
@@ -79,4 +79,4 @@ class YourGemClassTest < Minitest::Test
 end
 ```
 
-The helpers, originally implemented by @sampersand, yields special objects which implements only `#to_i` or other conversion methods, and you can make sure your method accepts more types than primitive `Integer`.
+The helpers, originally implemented by [@sampersand](https://github.com/sampersand), yields special objects which implements only `#to_i` or other conversion methods, and you can make sure your method accepts more types than primitive `Integer`.
