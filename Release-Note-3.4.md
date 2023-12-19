@@ -41,7 +41,7 @@ RBS 3.4 ships with the update type definitions for Ruby 3.3. Although we still h
 
 (Note that Ruby 3.3.0 is not released yet, and the embedded docs will be out of date slightly. We plan to make another release just after Ruby 3.3.0 is out.)
 
-## `RBS::UnitTest`
+## `RBS::UnitTest` ([#1687](https://github.com/ruby/rbs/pull/1687), [#1660](https://github.com/ruby/rbs/pull/1660))
 
 RBS ships with `rbs/unit_test` module that helps writing tests the type definition of your gems. The `#assert_send_type` is the core assertion that calls a method and validates if given arguments and the return value is compatible with the type definition in RBS.
 
