@@ -4,10 +4,10 @@ Some of the highlights in RBS 3.4 are:
 * Ruby 3.3 updates ([#1689](https://github.com/ruby/rbs/pull/1689), [#1684](https://github.com/ruby/rbs/pull/1684), [#1676](https://github.com/ruby/rbs/pull/1676), [#1674](https://github.com/ruby/rbs/pull/1674))
 * `RBS::UnitTest` ([#1687](https://github.com/ruby/rbs/pull/1687), [#1660](https://github.com/ruby/rbs/pull/1660))
 
-You can install it with `$ gem install rbs --pre` or using Bundler.
+You can install it with `$ gem install rbs` or using Bundler.
 
 ```ruby
-gem 'rbs', '~> 3.4.0.pre'
+gem 'rbs', '~> 3.4.0'
 ```
 
 Read the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
