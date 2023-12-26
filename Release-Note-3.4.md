@@ -39,7 +39,7 @@ It provides a few options to control the behavior, and you can specify `--log-le
 
 RBS 3.4 ships with the update type definitions for Ruby 3.3. Although we still have uncovered methods and modules, it ships with better coverage of Ruby 3.3 updates.
 
-(Note that Ruby 3.3.0 is not released yet, and the embedded docs will be out of date slightly. We plan to make another release just after Ruby 3.3.0 is out.)
+(We released RBS 3.4.1 which ships with updated embedded RDoc based on ruby-3.3.0.)
 
 ## `RBS::UnitTest` ([#1687](https://github.com/ruby/rbs/pull/1687), [#1660](https://github.com/ruby/rbs/pull/1660))
 
