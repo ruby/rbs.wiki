@@ -79,4 +79,4 @@ class YourGemClassTest < Minitest::Test
 end
 ```
 
-The helpers, originally implemented by [@sampersand](https://github.com/sampersand), yields special objects which implements only `#to_i` or other conversion methods, and you can make sure your method accepts more types than primitive `Integer`.
+The helpers, originally implemented by [@sampersand](https://github.com/sampersand), yields special objects which implements only `#to_int` or other conversion methods, and you can make sure your method accepts more types than primitive `Integer`.
