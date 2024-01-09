@@ -69,7 +69,7 @@ Do you want to support common `to_?` methods? You can test them using `with_***`
 ```rb
 class YourGemClassTest < Minitest::Test
   def test_foo
-    with_int(123) do |i|    # `i` will be an Integer or an object with `#to_i` method
+    with_int(123) do |i|    # `i` will be an Integer or an object with `#to_int` method
       assert_send_type(
         "(int) -> String",
         YourGemClass.new, :foo, i
