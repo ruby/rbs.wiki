@@ -1,6 +1,6 @@
 Some of the highlights in RBS 3.5 are:
 
-* Optional record keys ([#1717](https://github.com/ruby/rbs/pull/1717))
+* Optional record keys ([#1717](https://github.com/ruby/rbs/pull/1717), [#1732](https://github.com/ruby/rbs/pull/1732))
 * *Untyped* function parameters ([#1806](https://github.com/ruby/rbs/pull/1806))
 * Add lexer API ([#1829](https://github.com/ruby/rbs/pull/1829), [#1831](https://github.com/ruby/rbs/pull/1831))
 
@@ -16,11 +16,53 @@ Read the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for t
 > * RBS 3.5 has many stdlib signature updates. Updating to 3.5 may cause having different type checking results.
 > * Using new syntax may cause issues with tools that doesn't support RBS 3.5
 
-## Optional record keys
+## Optional record keys 
+
+**Pull Requests:** [#1717](https://github.com/ruby/rbs/pull/1717), [#1732](https://github.com/ruby/rbs/pull/1732)
+
+The record keys with `?` prefix are optional.
+
+```rb
+type json = {
+  ?id: Integer,
+  name: String,
+  email: String?
+}
+```
+
+As you can see in `types.rbs`, the `Types::Record` type provides three methods.
+
+```rbs
+class RBS::Types::Record
+  attr_reader all_fields: Hash[Symbol, [t, bool]]
+  attr_reader fields: Hash[Symbol, t]
+  attr_reader optional_fields: Hash[Symbol, t]
+end
+```
+
+The `#fields` only contains *required* fields, and `optional_fields` contains *optional* fields. It means the existing RBS based tools continue working but ignores *optional* fields.
 
 ## *Untyped* function parameters
 
+**Pull Requests:** [#1806](https://github.com/ruby/rbs/pull/1806)
+
+Method type parameters and block parameters can be *untyped* with `(?)` syntax.
+
+```rbs
+class Foo
+  def dynamic: (?) -> void
+end
+
+class ActiveRecord::Base
+  def self.scope: (Symbol) { (?) -> void } -> void
+                | (Symbol, ^(?) -> void) -> void
+end
+```
+
+
 ## Lexer API
+
+**Pull Requests:** [#1829](https://github.com/ruby/rbs/pull/1829), [#1831](https://github.com/ruby/rbs/pull/1831)
 
 `Parser.lex` method returns the list of tokens from the input, without constructing syntax tree.
 
