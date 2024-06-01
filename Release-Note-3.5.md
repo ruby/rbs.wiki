@@ -52,13 +52,22 @@ Method type parameters and block parameters can be *untyped* with `(?)` syntax.
 class Foo
   def dynamic: (?) -> void
 end
+```
 
+There is no type checking on parameters to call/define the method, and developers are responsible to call/define the methods with correct parameters. Note that the method with `(?)` accepts any blocks.
+
+One of the motivating examples is the `scope` method in ActiveRecord. It defines methods with given name and the implementation of the method is given as a block (or proc). RBS cannot type check them statically, but we couldn't write the type of the methods correctly.
+
+```rbs
 class ActiveRecord::Base
   def self.scope: (Symbol) { (?) -> void } -> void
                 | (Symbol, ^(?) -> void) -> void
 end
 ```
 
+Using the `(?)` parameter, we pass any blocks/procs to the methods while the developers are responsible for keep them consistent with other codebase or the type definition.
+
+Having the new syntax in the RBS file will result in unexpected errors if the RBS based tools don't support the syntax.
 
 ## Lexer API
 
