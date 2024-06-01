@@ -2,6 +2,7 @@ Some of the highlights in RBS 3.5 are:
 
 * Optional record keys ([#1717](https://github.com/ruby/rbs/pull/1717))
 * *Untyped* function parameters ([#1806](https://github.com/ruby/rbs/pull/1806))
+* Add lexer API ([#1829](https://github.com/ruby/rbs/pull/1829), [#1831](https://github.com/ruby/rbs/pull/1831))
 
 You can install it with `$ gem install rbs` or using Bundler.
 
@@ -16,3 +17,7 @@ RBS 3.5 has many stdlib signature updates. Updating to 3.5 may cause having diff
 ## Optional record keys
 
 ## *Untyped* function parameters
+
+## Lexer API
+
+`Parser.lex` method returns the list of tokens from the input, without constructing syntax tree.
