@@ -2,11 +2,6 @@ This is the list of features that are planned for the next a few releases and fo
 
 Issues will be linked from each item for discussion.
 
-# 3.4
-
-* Delay type name resolution for faster startup
-* New syntax for *untyped* block type/method type parameters: `(?) -> T`
-
 # Future
 
 * Better block type <-> proc type interoperability
@@ -18,6 +13,10 @@ Issues will be linked from each item for discussion.
 ---
 
 # Released versions
+
+## [[Release-Note-3.5]]
+
+* New syntax for *untyped* block type/method type parameters: `(?) -> T`
 
 ## [[Release-Note-3.3]]
 
