@@ -12,7 +12,9 @@ gem 'rbs', '~> 3.5.0.pre'
 
 Read the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
 
-RBS 3.5 has many stdlib signature updates. Updating to 3.5 may cause having different type checking results.
+> [!WARNING]
+> * RBS 3.5 has many stdlib signature updates. Updating to 3.5 may cause having different type checking results.
+> * Using new syntax may cause issues with tools that doesn't support RBS 3.5
 
 ## Optional record keys
 
