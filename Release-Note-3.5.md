@@ -23,3 +23,11 @@ Read the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for t
 ## Lexer API
 
 `Parser.lex` method returns the list of tokens from the input, without constructing syntax tree.
+
+```rb
+tokens = RBS::Parser.lex(source)
+```
+
+The tokens contains all tokens from the source code, including comments and trivia tokens.
+
+You can use the API to implement linters or something that works on comments.
