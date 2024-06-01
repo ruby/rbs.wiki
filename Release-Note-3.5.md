@@ -3,7 +3,7 @@ Some of the highlights in RBS 3.5 are:
 * Optional record keys ([#1717](https://github.com/ruby/rbs/pull/1717))
 * *Untyped* function parameters ([#1806](https://github.com/ruby/rbs/pull/1806))
 
-You can install it with $ gem install rbs or using Bundler.
+You can install it with `$ gem install rbs` or using Bundler.
 
 ```rb
 gem 'rbs', '~> 3.5.0.pre'
