@@ -7,7 +7,7 @@ Some of the highlights in RBS 3.5 are:
 You can install it with `$ gem install rbs` or using Bundler.
 
 ```rb
-gem 'rbs', '~> 3.5.0.pre'
+gem 'rbs', '~> 3.5.0'
 ```
 
 Read the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
