@@ -2,10 +2,10 @@ RBS 3.7 is a maintenance release before Ruby 3.4 and rbs-inline migration. It sh
 
 * `mutex_m` support
 
-You can install it with `$ gem install rbs --pre` or using Bundler.
+You can install it with `$ gem install rbs` or using Bundler.
 
 ```rb
-gem 'rbs', '~> 3.7.0.pre'
+gem 'rbs', '~> 3.7.0'
 ```
 
 Read the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
