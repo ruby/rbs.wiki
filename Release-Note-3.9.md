@@ -1,0 +1,35 @@
+Some of the highlights in RBS 3.9 are:
+
+* Add `resolve-type-names: false` magic comment ([#2234](https://github.com/ruby/rbs/pull/2234))
+* Improved method annotation processing ([#2301](https://github.com/ruby/rbs/pull/2301))
+* Improved validation ([#2237](https://github.com/ruby/rbs/pull/2237), [#2241](https://github.com/ruby/rbs/pull/2241), [#2289](https://github.com/ruby/rbs/pull/2289), [#2294](https://github.com/ruby/rbs/pull/2294), [#2300](https://github.com/ruby/rbs/pull/2300))
+
+You can install it with `$ gem install rbs --pre` or using Bundler.
+
+```rb
+gem 'rbs', '~> 3.9.0.dev'
+```
+
+Read the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
+
+## Add `resolve-type-names: false` magic comment
+
+**PR**: [#2234](https://github.com/ruby/rbs/pull/2234)
+
+You can add `resolve-type-names: false` magic comment at the beginning of RBS files to skip type name resolution. This makes RBS file loading faster, typically for generated RBS files where the type names can be identified already.
+
+```rbs
+# resolve-type-names: false
+
+class Foo
+  def foo: () -> ::String         # ::String should be used instead of String
+end
+```
+
+## Improved method annotation processing
+
+**PR**: [#2301](https://github.com/ruby/rbs/pull/2301)
+
+## Improved validation 
+
+**PRs**: [#2237](https://github.com/ruby/rbs/pull/2237), [#2241](https://github.com/ruby/rbs/pull/2241), [#2289](https://github.com/ruby/rbs/pull/2289), [#2294](https://github.com/ruby/rbs/pull/2294), [#2300](https://github.com/ruby/rbs/pull/2300)
