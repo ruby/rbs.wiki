@@ -2,7 +2,7 @@ Some of the highlights in RBS 3.9 are:
 
 * Add `resolve-type-names: false` magic comment ([#2234](https://github.com/ruby/rbs/pull/2234))
 * Annotations on constants, globals, class/module aliases ([#2302](https://github.com/ruby/rbs/pull/2302))
-* Improved method annotation processing ([#2301](https://github.com/ruby/rbs/pull/2301))
+* Annotation processing overhaul ([#2301](https://github.com/ruby/rbs/pull/2301))
 * Improved validation ([#2237](https://github.com/ruby/rbs/pull/2237), [#2241](https://github.com/ruby/rbs/pull/2241), [#2289](https://github.com/ruby/rbs/pull/2289), [#2294](https://github.com/ruby/rbs/pull/2294), [#2300](https://github.com/ruby/rbs/pull/2300))
 * Untyped proc type can have `self` type hint ([#2325](https://github.com/ruby/rbs/pull/2325))
 * Replace `%a{steep:deprecated}` with `%a{deprecated}` ([#2328](https://github.com/ruby/rbs/pull/2328))
@@ -46,7 +46,7 @@ $NAME: String
 module Foo = Kernel
 ```
 
-## Improved method annotation processing
+## Annotation processing overhaul
 
 **PR**: [#2301](https://github.com/ruby/rbs/pull/2301)
 
@@ -74,6 +74,8 @@ class Test2 = Test
 ```
 
 `::Test` is deprecated but `::Test2` is not.
+
+Note that `RBS::Definition::Method::TypeDef#annotations` is deprecated with this. It now has `#member_annotations` for annotations on the method definition and `#overload_annotations` for annotations on the overload.
 
 ## Improved validation 
 
