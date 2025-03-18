@@ -50,11 +50,46 @@ module Foo = Kernel
 
 **PR**: [#2301](https://github.com/ruby/rbs/pull/2301)
 
+Annotations given to method definition resets to its aliases.
+
+```rbs
+class Test
+  %a{deprecated}
+  def foo: %a{implicitly-returns-nil} () -> String
+
+  alias bar foo
+end
+```
+
+In this example, `%a{deprecated}` annotation is given to the `def` syntax of `foo`, while the `%a{implicitly-returns-nil}` annotation is attached to the method overload. Because the annotation on `def` syntax resets on `alias`, `bar` doesn't have `%a{deprecated}` annotation. However, `%a{implicitly-returns-nil}` is attached the overload, and the method overload in `bar` inherits the annotations.
+
+Annotations on class/module aliases also resets the original annotations.
+
+```rbs
+%a{deprecated}
+class Test
+end
+
+class Test2 = Test
+```
+
+`::Test` is deprecated but `::Test2` is not.
+
 ## Improved validation 
 
 **PRs**: [#2237](https://github.com/ruby/rbs/pull/2237), [#2241](https://github.com/ruby/rbs/pull/2241), [#2289](https://github.com/ruby/rbs/pull/2289), [#2294](https://github.com/ruby/rbs/pull/2294), [#2300](https://github.com/ruby/rbs/pull/2300)
 
-## * Replace `%a{steep:deprecated}` with `%a{deprecated}`
+## Untyped proc type can have `self` type hint
+
+**PR**: [#2325](https://github.com/ruby/rbs/pull/2325)
+
+Untyped proc types, `^(?) -> T`, can have `self` type hint.
+
+```rbs
+type t = ^(?) [self: String] -> void
+```
+
+## Replace `%a{steep:deprecated}` with `%a{deprecated}`
 
 **PR**: [#2328](https://github.com/ruby/rbs/pull/2328)
 
