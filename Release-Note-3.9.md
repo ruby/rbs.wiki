@@ -1,8 +1,10 @@
 Some of the highlights in RBS 3.9 are:
 
 * Add `resolve-type-names: false` magic comment ([#2234](https://github.com/ruby/rbs/pull/2234))
+* Annotations on constants, globals, class/module aliases ([#2302](https://github.com/ruby/rbs/pull/2302))
 * Improved method annotation processing ([#2301](https://github.com/ruby/rbs/pull/2301))
 * Improved validation ([#2237](https://github.com/ruby/rbs/pull/2237), [#2241](https://github.com/ruby/rbs/pull/2241), [#2289](https://github.com/ruby/rbs/pull/2289), [#2294](https://github.com/ruby/rbs/pull/2294), [#2300](https://github.com/ruby/rbs/pull/2300))
+* Untyped proc type can have `self` type hint ([#2325](https://github.com/ruby/rbs/pull/2325))
 
 You can install it with `$ gem install rbs --pre` or using Bundler.
 
@@ -24,6 +26,23 @@ You can add `resolve-type-names: false` magic comment at the beginning of RBS fi
 class Foo
   def foo: () -> ::String         # ::String should be used instead of String
 end
+```
+
+## Annotations on constants, globals, class/module aliases
+
+**PR**: [#2302](https://github.com/ruby/rbs/pull/2302)
+
+Constant declarations, global declarations, and class/module alias declarations can be annotated.
+
+```rbs
+%a{deprecated}
+VERSION: String
+
+%a{deprecated}
+$NAME: String
+
+%a{deprecated}
+module Foo = Kernel
 ```
 
 ## Improved method annotation processing
