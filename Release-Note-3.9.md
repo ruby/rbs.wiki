@@ -81,6 +81,19 @@ Note that `RBS::Definition::Method::TypeDef#annotations` is deprecated with this
 
 **PRs**: [#2237](https://github.com/ruby/rbs/pull/2237), [#2241](https://github.com/ruby/rbs/pull/2241), [#2289](https://github.com/ruby/rbs/pull/2289), [#2294](https://github.com/ruby/rbs/pull/2294), [#2300](https://github.com/ruby/rbs/pull/2300)
 
+RBS 3.9 introduces some validations.
+
+```rbs
+class Foo < Array           # Rejects incorrect type application
+  @foo: String
+  @foo: Integer             # Rejects the duplicated instance variable declaration
+
+  @bar: String[Integer]     # Rejects variable type validation
+end
+```
+
+Note that instance variable declaration duplication validation works for variable declarations but skips instance variables defined through `attr_reader`-likes.
+
 ## Untyped proc type can have `self` type hint
 
 **PR**: [#2325](https://github.com/ruby/rbs/pull/2325)
@@ -97,7 +110,7 @@ type t = ^(?) [self: String] -> void
 
 RBS now ships with `%a{deprecated}` annotation. The annotation is supported with Steep >= 1.10.
 
-```
+```rbs
 %a{deprecated}
 VERSION: String
 
