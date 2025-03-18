@@ -7,10 +7,10 @@ Some of the highlights in RBS 3.9 are:
 * Untyped proc type can have `self` type hint ([#2325](https://github.com/ruby/rbs/pull/2325))
 * Replace `%a{steep:deprecated}` with `%a{deprecated}` ([#2328](https://github.com/ruby/rbs/pull/2328))
 
-You can install it with `$ gem install rbs --pre` or using Bundler.
+You can install it with `$ gem install rbs` or using Bundler.
 
 ```rb
-gem 'rbs', '~> 3.9.0.dev'
+gem 'rbs', '~> 3.9.0'
 ```
 
 Read the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for the details.
