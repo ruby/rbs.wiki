@@ -5,6 +5,7 @@ Some of the highlights in RBS 3.9 are:
 * Improved method annotation processing ([#2301](https://github.com/ruby/rbs/pull/2301))
 * Improved validation ([#2237](https://github.com/ruby/rbs/pull/2237), [#2241](https://github.com/ruby/rbs/pull/2241), [#2289](https://github.com/ruby/rbs/pull/2289), [#2294](https://github.com/ruby/rbs/pull/2294), [#2300](https://github.com/ruby/rbs/pull/2300))
 * Untyped proc type can have `self` type hint ([#2325](https://github.com/ruby/rbs/pull/2325))
+* Replace `%a{steep:deprecated}` with `%a{deprecated}` ([#2328](https://github.com/ruby/rbs/pull/2328))
 
 You can install it with `$ gem install rbs --pre` or using Bundler.
 
@@ -52,3 +53,19 @@ module Foo = Kernel
 ## Improved validation 
 
 **PRs**: [#2237](https://github.com/ruby/rbs/pull/2237), [#2241](https://github.com/ruby/rbs/pull/2241), [#2289](https://github.com/ruby/rbs/pull/2289), [#2294](https://github.com/ruby/rbs/pull/2294), [#2300](https://github.com/ruby/rbs/pull/2300)
+
+## * Replace `%a{steep:deprecated}` with `%a{deprecated}`
+
+**PR**: [#2328](https://github.com/ruby/rbs/pull/2328)
+
+RBS now ships with `%a{deprecated}` annotation. The annotation is supported with Steep >= 1.10.
+
+```
+%a{deprecated}
+VERSION: String
+
+%a{deprecated: Use `RBS::VERSION` instead}
+VERSION: String
+```
+
+The `%a{deprecated}` annotation can have optional message after `:` which is printed on diagnostics to help migration.
