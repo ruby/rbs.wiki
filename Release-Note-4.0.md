@@ -16,6 +16,9 @@ Read the [CHANGELOG](https://github.com/ruby/rbs/blob/master/CHANGELOG.md) for t
 
 ## Experimental inline RBS declaration
 
+> [!WARNING]  
+> RBS inline is still *experimental* and may change in future releases. Not all of the [rbs-inline](https://github.com/soutaro/rbs-inline) features are supported yet.
+
 RBS 4.0 ships with experimental support for inline RBS type annotations, allowing you to write type information directly in Ruby source files using comments. Instead of maintaining separate `.rbs` files, you can keep your type information alongside your code.
 
 ```ruby
@@ -28,8 +31,6 @@ end
 RBS 4.0 supports instance method definitions, attributes, instance variable declarations, constant declarations, inheritance, and mixins.
 
 See [docs/inline.md](https://github.com/ruby/rbs/blob/master/docs/inline.md) for the full syntax details.
-
-**Note:** RBS inline is still *experimental* and may change in future releases. Not all of the `rbs-inline` features are supported yet.
 
 ## Generics lower bounds
 
