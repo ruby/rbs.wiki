@@ -1,5 +1,3 @@
-# Release Note 4.0
-
 Some of the highlights in RBS 4.0 are:
 
 - Experimental inline RBS declaration
