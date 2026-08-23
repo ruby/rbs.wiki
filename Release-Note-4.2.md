@@ -5,7 +5,7 @@ Some of the highlights in RBS 4.2 are:
 * Parser and AST support for `...` forwarding parameters, disabled by default ([#3042](https://github.com/ruby/rbs/pull/3042), [#3087](https://github.com/ruby/rbs/pull/3087))
 * Parser byte-range and CRLF location fixes ([#3083](https://github.com/ruby/rbs/pull/3083), [#3085](https://github.com/ruby/rbs/pull/3085), [#3069](https://github.com/ruby/rbs/pull/3069))
 
-You can install it with `$ gem install rbs --pre` or using Bundler.
+You can install it with `$ gem install rbs` or using Bundler.
 
 ```rb
 gem 'rbs', '~> 4.2.0'
